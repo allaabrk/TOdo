@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>My Tasks</h1>
+    <p id="count" aria-live="polite"></p>
+    <form id="form">
+      <input id="input" placeholder="What needs doing?" aria-label="New task" required autocomplete="off">
+      <label>Due date and time <input id="due" type="datetime-local"></label>
+      <label>Priority
+        <select id="priority"><option value="1">High</option><option value="2" selected>Normal</option><option value="3">Low</option></select>
+      </label>
+      <button>Add task</button>
+    </form>
+    <button id="notify" type="button">Turn on notifications</button>
+    <div id="alerts" role="alert"></div>
+    <div id="list"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
